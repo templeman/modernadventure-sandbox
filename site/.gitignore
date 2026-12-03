@@ -24,6 +24,7 @@ web/app/themes/storefront
 !.env.example
 
 # Composer
+auth.json
 /vendor
 
 # WP-CLI
