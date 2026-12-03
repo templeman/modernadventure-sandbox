@@ -5,4 +5,4 @@
 # open:
 #   admin: "https://mysite.com/wp/wp-admin"
 vm:
-  ubuntu: "22.04"
+  ubuntu: "24.04"
