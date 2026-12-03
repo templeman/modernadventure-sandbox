@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c347e34195d0bbcd323a7d27a7f2a957",
+    "content-hash": "96e0f055faddeea8196fe1a825690ef7",
     "packages": [
         {
             "name": "altcha-org/altcha",
@@ -804,7 +804,7 @@
         },
         {
             "name": "roots/wordpress",
-            "version": "6.9.12",
+            "version": "7.1.5",
             "require": {
                 "roots/wordpress-core-installer": "^4.0",
                 "roots/wordpress-no-content": "self.version"
@@ -824,7 +824,7 @@
             ],
             "support": {
                 "issues": "https://github.com/roots/wordpress/issues",
-                "source": "https://github.com/roots/wordpress/tree/7.1.4"
+                "source": "https://github.com/roots/wordpress/tree/7.1.5"
             },
             "funding": [
                 {
@@ -833,7 +833,7 @@
                 }
             ],
             "time": "2026-03-22T13:26:54+00:00",
-            "published-time": "2026-11-18T17:14:15+00:00"
+            "published-time": "2026-11-18T17:14:22+00:00"
         },
         {
             "name": "roots/wordpress-core-installer",
@@ -906,12 +906,12 @@
         },
         {
             "name": "roots/wordpress-no-content",
-            "version": "6.9.12",
+            "version": "7.1.5",
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.w.org/release/wordpress-6.9.12-no-content.zip",
-                "reference": "6.9.12",
-                "shasum": "95cad296bfe03f312a496678dbc8e04ae2abd206",
+                "url": "https://downloads.w.org/release/wordpress-7.1.5-no-content.zip",
+                "reference": "7.1.5",
+                "shasum": "360c3644ce4e382e254aa4f0c1e56d5082efe2ff",
                 "mirrors": [
                     {
                         "url": "https://repo.packagist.com/moad/dists/%package%/%version%/r%reference%.%type%",
@@ -920,10 +920,10 @@
                 ]
             },
             "require": {
-                "php": ">= 7.2.24"
+                "php": ">= 7.4"
             },
             "provide": {
-                "wordpress/core-implementation": "6.9.12"
+                "wordpress/core-implementation": "7.1.5"
             },
             "suggest": {
                 "ext-curl": "Performs remote request operations.",
@@ -974,7 +974,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-11-18T17:13:36+00:00",
+            "time": "2026-11-18T17:13:39+00:00",
             "published-time": "2026-11-18T17:13:48+00:00"
         },
         {
